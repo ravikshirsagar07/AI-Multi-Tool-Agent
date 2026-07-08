@@ -1,0 +1,81 @@
+2026-07-08 12:48:01,456 [INFO] Seeding database at D:\Project\Streamlit Projects\Agent 2\database\employees.db...
+2026-07-08 12:48:01,480 [INFO] Database successfully seeded.
+2026-07-08 12:48:01,480 [INFO] Calculator Tool invoked with expression: 567 * 89
+2026-07-08 12:48:01,484 [INFO] Wikipedia Tool invoked with query: Streamlit
+2026-07-08 12:48:38,167 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 12:48:38,167 [INFO] Calculator Tool invoked with expression: 567 * 89
+2026-07-08 12:48:38,175 [INFO] Wikipedia Tool invoked with query: Streamlit
+2026-07-08 12:54:54,589 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 12:58:47,443 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:00:17,953 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:00:21,635 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:00:21,717 [INFO] Wikipedia Tool invoked with query: Machine learning
+2026-07-08 13:00:23,475 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:01:19,402 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:02:29,379 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:02:30,913 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:02:31,023 [INFO] Wikipedia Tool invoked with query: LangChain
+2026-07-08 13:02:32,558 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:02:32,652 [INFO] DuckDuckGo Search Tool invoked with query: LangChain
+2026-07-08 13:02:32,971 [INFO] response: https://www.bing.com/search?q=LangChain 200
+2026-07-08 13:02:34,267 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:04:51,842 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:04:51,842 [INFO] Calculator Tool invoked with expression: 567 * 89
+2026-07-08 13:04:51,842 [INFO] Wikipedia Tool invoked with query: Streamlit
+2026-07-08 13:05:42,674 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:06:23,574 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:06:26,025 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:06:26,093 [INFO] DuckDuckGo Search Tool invoked with query: cheapest flights from Mumbai to Goa this weekend
+2026-07-08 13:06:26,368 [INFO] response: https://www.bing.com/search?q=cheapest+flights+from+Mumbai+to+Goa+this+weekend 200
+2026-07-08 13:06:26,821 [INFO] response: https://www.bing.com/search?q=hotels+in+Goa+under+%E2%82%B94000+per+night 200
+2026-07-08 13:06:26,910 [INFO] DuckDuckGo Search Tool invoked with query: Goa weather forecast this weekend
+2026-07-08 13:06:27,175 [INFO] response: https://www.bing.com/search?q=Goa+weather+forecast+this+weekend 200
+2026-07-08 13:06:28,480 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:08:11,048 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:08:29,464 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:08:32,946 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:08:33,229 [INFO] DuckDuckGo Search Tool invoked with query: cheapest flights from Mumbai to Goa this weekend
+2026-07-08 13:08:33,542 [INFO] response: https://www.bing.com/search?q=cheapest+flights+from+Mumbai+to+Goa+this+weekend 200
+2026-07-08 13:08:33,910 [INFO] response: https://www.bing.com/search?q=hotels+in+Goa+under+%E2%82%B94000+per+night 200
+2026-07-08 13:08:34,009 [INFO] DuckDuckGo Search Tool invoked with query: Goa weather forecast this weekend
+2026-07-08 13:08:34,344 [INFO] response: https://www.bing.com/search?q=Goa+weather+forecast+this+weekend 200
+2026-07-08 13:08:35,369 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:10:06,164 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:10:07,944 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:18:26,386 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:18:34,573 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:18:35,909 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:18:48,832 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:18:50,947 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:19:12,335 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:19:16,075 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:19:16,329 [INFO] DuckDuckGo Search Tool invoked with query: cheapest flights from Mumbai to Goa this weekend
+2026-07-08 13:19:18,150 [INFO] response: https://www.bing.com/search?q=cheapest+flights+from+Mumbai+to+Goa+this+weekend 200
+2026-07-08 13:19:18,227 [INFO] No results for specific query. Retrying broad search: cheapest flights from Mumbai
+2026-07-08 13:19:20,206 [INFO] response: https://www.bing.com/search?q=cheapest+flights+from+Mumbai 200
+2026-07-08 13:19:20,233 [INFO] DuckDuckGo Search Tool invoked with query: hotels in Goa under ₹4000 per night
+2026-07-08 13:19:21,995 [INFO] response: https://www.bing.com/search?q=hotels+in+Goa+under+Rs.+4000+per+night 200
+2026-07-08 13:19:22,802 [INFO] No results for specific query. Retrying broad search: hotels in Goa under
+2026-07-08 13:19:24,814 [INFO] response: https://www.bing.com/search?q=hotels+in+Goa+under 200
+2026-07-08 13:19:25,205 [INFO] DuckDuckGo Search Tool invoked with query: Goa weather forecast this weekend
+2026-07-08 13:19:26,996 [INFO] response: https://www.bing.com/search?q=Goa+weather+forecast+this+weekend 200
+2026-07-08 13:19:28,296 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:19:32,282 [INFO] Query: I want to travel from Mumbai to Goa this weekend.
+Find the cheapest flight, suggest a hotel under ₹4000/night,
+and tell me the weather. | Tool Used: DuckDuckGo_Search, DuckDuckGo_Search, DuckDuckGo_Search | Execution Time: 19928.71ms | Tokens: 0
+2026-07-08 13:20:59,669 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:21:01,531 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:22:06,916 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:22:12,353 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:22:14,191 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:22:50,140 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:23:08,372 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:24:17,005 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:25:15,822 [INFO] Database already exists at D:\Project\Streamlit Projects\Agent 2\database\employees.db. Skipping seeding.
+2026-07-08 13:25:18,263 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:25:18,276 [INFO] Wikipedia Tool invoked with query: GPT-5
+2026-07-08 13:25:20,400 [INFO] Wikipedia Tool invoked with query: Claude AI
+2026-07-08 13:25:22,947 [INFO] Wikipedia Tool invoked with query: Gemini AI
+2026-07-08 13:25:27,037 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:25:32,189 [INFO] Query: Compare GPT-5, Claude, and Gemini.
+Create a comparison table and summarize which model is best for coding. | Tool Used: Wikipedia_Search, Wikipedia_Search, Wikipedia_Search | Execution Time: 16349.05ms | Tokens: 0
